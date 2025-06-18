@@ -19,7 +19,9 @@ The DC motor needs a current of 12V, 360mA.
 By considering the next higher values: 12V, 1A, use a 12V adapter.
 
 
-# | Sl. No | Consumable          | Length      | Breadth | Thickness | Volume (m³) | Weight (kg) | Quantity | Total Volume (m³) | Total Weight (kg) | Unit EE (MJ/m³) | Unit EE (MJ/kg) | Total EE (MJ) |
+# 
+
+| Sl. No | Consumable          | Length      | Breadth | Thickness | Volume (m³) | Weight (kg) | Quantity | Total Volume (m³) | Total Weight (kg) | Unit EE (MJ/m³) | Unit EE (MJ/kg) | Total EE (MJ) |
 |--------|---------------------|-------------|---------|-----------|-------------|-------------|----------|-------------------|-------------------|------------------|------------------|----------------|
 | 1      | Acrylic sheet       | dia=200     |         | 6         | 0.188       | 0.221       | 2        | 0.442             |                   | 117              |                  | 51.714         |
 | 2      | Nylon rod           | len=110     | 20      |           | 0.0003456   | 0.0397      | 1        | 0.04              |                   |                  | 95               | 3.7715         |
