@@ -1,16 +1,26 @@
 # MSBS CALCULATIONS
 # MS 
 Volume of hub = 3.345 cm³
+
 Volume of circular plane = 16.428 cm³
+
 Volume of arm = 28 cm³
-→ Total volume = 56.373 cm³
-→ Density = 0.05637 kg/cm³
-Force Calculation:
-Considering a coefficient of friction: 
-Torque:
-Safety Factor Calculation:
+
+→ Total volume = 56.373 cm³ or 0.05637 kg/cm³
+
+Force Calculation: 
+
+Considering a coefficient of friction: 0.5
+
+F=mxg=0.05637 x 9.8 = 0.552426 x 0.5 =0.2762
+
+Torque(F x R): 0.2762 x 2.95cm = 0.81279
+
+Safety Factor Calculation: 1.5 x 0.81279=1.22kgcm
+
 Conclusion:
 “The maximum torque is 1.222 kg cm, which requires a 100 rpm actuator, but considering the next higher value (30 rpm), we are choosing a DC actuator.”
+
 # Adapter Calculation
 We are using a DC motor.
 Full load current of the DC motor is 300 mA.
