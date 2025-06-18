@@ -22,11 +22,11 @@ Conclusion:
 “The maximum torque is 1.222 kg cm, which requires a 100 rpm actuator, but considering the next higher value (30 rpm), we are choosing a DC actuator.”
 
 # Adapter Calculation
-We are using a DC motor.
+We are using a 1 DC motor.
 Full load current of the DC motor is 300 mA.
-By considering the electrical safety factor of 1.2, the required current to run the DC motor is:
+By considering the electrical safety factor of 1.2, the required current to run the DC motor is: 360mA or 0.36A
 The DC motor needs a current of 12V, 360mA.
-By considering the next higher values: 12V, 1A, use a 12V adapter.
+By considering the next higher values: 1A-12V adapter.
 
 
 # 
